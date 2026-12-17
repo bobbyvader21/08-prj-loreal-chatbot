@@ -7,6 +7,7 @@ const sendBtn = document.getElementById("sendBtn");
 // 👉 Paste your Cloudflare Worker URL here (no API key needed!)
 const WORKER_URL = "https://loreal-chatbot.rcuellar138.workers.dev/";
 
+
 // The system prompt tells the AI who it is and what it may talk about
 const systemPrompt = `You are the L'Oréal Beauty Advisor, a friendly and knowledgeable assistant for L'Oréal.
 
